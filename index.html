@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URBANPULSE | Your Style Statement</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h2 class="logo">URBANPULSE</h2>
+        <button id="cart-button">
+            🛒 <span id="cart-count">0</span>
+        </button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>DEFINE YOUR STYLE.</h1>
+        <p>Fresh Designs. Unmatched Streetwear. Your new look is here.</p>
+        <button onclick="scrollToProducts()">Shop Now</button>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <h2>NEW ARRIVALS</h2>
+
+        <div class="categories">
+            <button class="active" data-category="All">All</button>
+            <button data-category="Topwear">Topwear</button>
+            <button data-category="Bottomwear">Bottomwear</button>
+            <button data-category="Outerwear">Outerwear</button>
+            <button data-category="Footwear">Footwear</button>
+            <button data-category="Accessories">Accessories</button>
+        </div>
+
+        <div class="product-grid" id="product-list"></div>
+    </section>
+
+    <!-- Shopping Cart -->
+    <section class="cart" id="cart">
+        <h2>YOUR BAG</h2>
+        <div id="cart-items"></div>
+        <h3 id="cart-total">Total: ₹0</h3>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>©️ 2026 URBANPULSE. All Rights Reserved.</p>
+        <p>Your Style. Your Statement.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
