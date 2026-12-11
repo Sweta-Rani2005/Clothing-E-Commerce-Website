@@ -3,53 +3,126 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>URBANPULSE | Your Style Statement</title>
+    <meta name="theme-color" content="#1769e0">
+    <title>URBANPULSE | Fashion, delivered your way</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="announcement-bar">
+        <span>✨ New season, new you</span>
+        <span>Free delivery on orders over ₹1,999</span>
+        <a href="#products">Explore the collection <span aria-hidden="true">↗</span></a>
+    </div>
 
-    <!-- Navigation Bar -->
-    <header>
-        <h2 class="logo">URBANPULSE</h2>
-        <button id="cart-button">
-            🛒 <span id="cart-count">0</span>
-        </button>
+    <header class="site-header">
+        <div class="header-main">
+            <a class="logo" href="#home" aria-label="UrbanPulse home">URBAN<span>PULSE</span><small>FASHION THAT MOVES</small></a>
+            <form class="search-box" id="search-form" role="search">
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <input id="search-input" type="search" placeholder="Search for styles, products and more" aria-label="Search products">
+                <button type="submit">Search</button>
+            </form>
+            <div class="header-actions">
+                <a class="account-link" href="#products"><svg class="action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="3.2"></circle><path d="M5.5 20c.5-3.5 2.7-5.3 6.5-5.3s6 1.8 6.5 5.3"></path></svg><span>Account</span></a>
+                <button id="cart-button" class="cart-button" type="button" aria-label="View shopping bag">
+                    <svg class="action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg><span>Bag</span><span id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+        <nav class="category-nav" aria-label="Shop by category">
+            <button class="active" data-category="All" type="button">All styles</button>
+            <button data-category="Topwear" type="button">Topwear</button>
+            <button data-category="Bottomwear" type="button">Bottomwear</button>
+            <button data-category="Outerwear" type="button">Outerwear</button>
+            <button data-category="Footwear" type="button">Footwear</button>
+            <button data-category="Accessories" type="button">Accessories</button>
+            <span class="nav-promo">⚡ Style deals</span>
+        </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <h1>DEFINE YOUR STYLE.</h1>
-        <p>Fresh Designs. Unmatched Streetwear. Your new look is here.</p>
-        <button onclick="scrollToProducts()">Shop Now</button>
-    </section>
+    <main id="home">
+        <section class="hero page-shell" aria-label="Seasonal fashion offer">
+            <div class="hero-copy">
+                <p class="eyebrow"><span></span> THE STREET EDIT · 2026</p>
+                <h1>Make room<br>for <em>more you.</em></h1>
+                <p class="hero-description">Fresh fits, everyday essentials, and the little details that make a look yours.</p>
+                <div class="hero-actions">
+                    <button class="primary-button" onclick="scrollToProducts()" type="button">Shop new arrivals <span aria-hidden="true">→</span></button>
+                    <span class="shipping-note">Easy returns · Quality picks</span>
+                </div>
+                <div class="hero-proof"><strong>4.8/5</strong><span>from 2,400+ style lovers</span><span class="proof-stars" aria-label="5 stars">★★★★★</span></div>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="hero-orbit orbit-one"></div>
+                <div class="hero-orbit orbit-two"></div>
+                <div class="hero-sun"></div>
+                <div class="hero-label label-top">NEW SEASON<br>ENERGY</div>
+                <div class="hero-label label-bottom">YOUR FIT.<br>YOUR RULES.</div>
+                <div class="hero-sticker">UP<br><span>’26</span></div>
+            </div>
+        </section>
 
-    <!-- Products Section -->
-    <section class="products" id="products">
-        <h2>NEW ARRIVALS</h2>
+        <section class="perks page-shell" aria-label="Shopping benefits">
+            <div><span class="perk-icon">↗</span><span><strong>Free shipping</strong><small>On orders over ₹1,999</small></span></div>
+            <div><span class="perk-icon">↺</span><span><strong>Easy 7-day returns</strong><small>Changed your mind? No stress.</small></span></div>
+            <div><span class="perk-icon">✓</span><span><strong>Quality you can feel</strong><small>Picked for your everyday</small></span></div>
+        </section>
 
-        <div class="categories">
-            <button class="active" data-category="All">All</button>
-            <button data-category="Topwear">Topwear</button>
-            <button data-category="Bottomwear">Bottomwear</button>
-            <button data-category="Outerwear">Outerwear</button>
-            <button data-category="Footwear">Footwear</button>
-            <button data-category="Accessories">Accessories</button>
-        </div>
+        <section class="shop-section page-shell" id="products">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">CURATED FOR YOUR CLOSET</p>
+                    <h2>Find your next <span>favourite.</span></h2>
+                </div>
+                <p class="section-aside">Good style. Great prices. Zero overthinking.</p>
+            </div>
 
-        <div class="product-grid" id="product-list"></div>
-    </section>
+            <div class="shop-toolbar">
+                <div class="filter-chips" aria-label="Filter by category">
+                    <button class="active" data-category="All" type="button">Everything</button>
+                    <button data-category="Topwear" type="button">Topwear</button>
+                    <button data-category="Bottomwear" type="button">Bottomwear</button>
+                    <button data-category="Outerwear" type="button">Outerwear</button>
+                    <button data-category="Footwear" type="button">Footwear</button>
+                    <button data-category="Accessories" type="button">Accessories</button>
+                </div>
+                <label class="sort-control">Sort by
+                    <select id="sort-select" aria-label="Sort products">
+                        <option value="featured">Featured</option>
+                        <option value="price-low">Price: low to high</option>
+                        <option value="price-high">Price: high to low</option>
+                        <option value="name">Name: A to Z</option>
+                    </select>
+                </label>
+            </div>
+            <div class="results-line"><span id="results-count">8 styles</span><span>Handpicked for the everyday</span></div>
+            <div class="product-grid" id="product-list" aria-live="polite"></div>
+            <p class="empty-state" id="empty-state" hidden>No styles found. Try another search or category.</p>
+        </section>
 
-    <!-- Shopping Cart -->
-    <section class="cart" id="cart">
-        <h2>YOUR BAG</h2>
-        <div id="cart-items"></div>
-        <h3 id="cart-total">Total: ₹0</h3>
-    </section>
+        <section class="cart-section page-shell" id="cart">
+            <div class="cart-heading"><div><p class="eyebrow">READY WHEN YOU ARE</p><h2>Your bag <span id="bag-heading-count">(0 items)</span></h2></div><a href="#products">Keep exploring <span aria-hidden="true">→</span></a></div>
+            <div class="cart-layout">
+                <div class="cart-card"><div id="cart-items"></div></div>
+                <aside class="order-card">
+                    <h3>Order summary</h3>
+                    <div class="order-line"><span>Subtotal</span><span id="cart-subtotal">₹0</span></div>
+                    <div class="order-line"><span>Delivery</span><span class="free-delivery">FREE</span></div>
+                    <div class="order-total"><span>Total</span><strong id="cart-total">₹0</strong></div>
+                    <button class="checkout-button" type="button" onclick="showCheckoutNotice()">Continue to checkout <span aria-hidden="true">→</span></button>
+                    <p class="secure-note">♡ &nbsp; Secure checkout · Easy returns</p>
+                </aside>
+            </div>
+        </section>
+    </main>
 
-    <!-- Footer -->
-    <footer>
-        <p>©️ 2026 URBANPULSE. All Rights Reserved.</p>
-        <p>Your Style. Your Statement.</p>
+    <footer class="site-footer">
+        <a class="logo footer-logo" href="#home">URBAN<span>PULSE</span><small>FASHION THAT MOVES</small></a>
+        <p>Dress like you mean it. © 2026 URBANPULSE.</p>
+        <a href="#home">Back to top ↑</a>
     </footer>
 
     <script src="script.js"></script>
